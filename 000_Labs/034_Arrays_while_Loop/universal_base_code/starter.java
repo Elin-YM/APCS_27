@@ -10,8 +10,14 @@ import java.util.Random;
 
 class starter {
 	public static void main(String args[]) {
-		// Your code goes below here
-		BaseClass test = new BaseClass();
+		int [] random= new int[1000];
+		int x=0;
+		while(x<random.length)
+		{
+			random[x]=(int)(Math.random()*1001);
+			System.out.println(random[x]);
+			x++;
+		}
 
 
 		

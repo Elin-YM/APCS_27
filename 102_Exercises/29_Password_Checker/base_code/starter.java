@@ -28,7 +28,35 @@ class starter {
         }  
 
 		/* ----------------------------------------------------------------------------------------- */
-		// Start here, use the array passwords
+
+        int Strength1=0;
+        int Strength2=0;
+        int Strength3=0;
+        int Strength0=0;
+		for (String pass: passwords)
+        {
+            if (pass.length()>=8&&(pass.contains("!")||pass.contains("@")||pass.contains("#")||pass.contains("$")||pass.contains("%")||pass.contains("^")||pass.contains("*")))
+            {
+                Strength3++;
+            }
+            else if (pass.contains("!")||pass.contains("@")||pass.contains("#")||pass.contains("$")||pass.contains("%")||pass.contains("^")||pass.contains("*"))
+            {
+                Strength2++;
+            }
+            else if (pass.length()>=8)
+            {
+                Strength1++;
+            }
+            else
+            {
+                Strength0++;
+            }
+        }
+        System.out.println("Strength 1 (8 or more characters): " + Strength1);
+        System.out.println("Strength 2 (special symbols): " + Strength2);
+        System.out.println("Strength 3 (over 8 characters & special symbols): " + Strength3);
+        System.out.println("No Strength: " + Strength0);
+
 
 		
 	}
